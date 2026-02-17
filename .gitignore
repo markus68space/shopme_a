@@ -1,0 +1,27 @@
+# shopme_admin
+shopme_admin/src/main/frontend
+shopme_admin/target
+
+# shopme_core
+shopme_core/target
+
+# shopme_shop
+shopme_shop/src/main/frontend
+shopme_shop/target
+
+# eclipse and java jvm
+.classpath
+.project
+.settings
+
+shopme_admin/.classpath
+shopme_admin/.project
+shopme_admin/.settings
+
+shopme_core/.classpath
+shopme_core/.project
+shopme_core/.settings
+
+shopme_shop/.classpath
+shopme_shop/.project
+shopme_shop/.settings
